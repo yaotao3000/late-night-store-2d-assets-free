@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/architecture/slider_closed.png" id="art0"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/architecture/slider_open.png" id="art1"]
+
+[node name="slider" type="Sprite2D"]
+centered = false
+offset = Vector2(-72.0, -166)
+texture = ExtResource("art0")
+script = ExtResource("script")
+states = {
+"slider_closed": ExtResource("art0"),
+"slider_open": ExtResource("art1")
+}

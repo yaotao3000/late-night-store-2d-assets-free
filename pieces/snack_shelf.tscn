@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/fixtures/snack_shelf_full.png" id="art0"]
+
+[node name="snack_shelf" type="Sprite2D"]
+centered = false
+offset = Vector2(-69.0, -168)
+texture = ExtResource("art0")
+script = ExtResource("script")
+states = {
+"snack_shelf_full": ExtResource("art0")
+}

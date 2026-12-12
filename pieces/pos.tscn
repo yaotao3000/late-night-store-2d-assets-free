@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/fixtures/pos_on.png" id="art0"]
+
+[node name="pos" type="Sprite2D"]
+centered = false
+offset = Vector2(-41.0, -70)
+texture = ExtResource("art0")
+script = ExtResource("script")
+states = {
+"pos_on": ExtResource("art0")
+}

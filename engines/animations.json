@@ -1,0 +1,54 @@
+{
+  "clerk_idle": {
+    "frames": [
+      "clerk_idle",
+      "clerk_idle2",
+      "clerk_idle3",
+      "clerk_idle4"
+    ],
+    "fps": 2,
+    "origin": [
+      27,
+      84
+    ]
+  },
+  "clerk_walk": {
+    "frames": [
+      "clerk_walk1",
+      "clerk_walk2",
+      "clerk_walk3",
+      "clerk_walk4"
+    ],
+    "fps": 6,
+    "origin": [
+      27,
+      84
+    ]
+  },
+  "clerk_checkout": {
+    "frames": [
+      "clerk_checkout",
+      "clerk_checkout2",
+      "clerk_checkout3",
+      "clerk_checkout4"
+    ],
+    "fps": 6,
+    "origin": [
+      27,
+      84
+    ]
+  },
+  "clerk_wipe": {
+    "frames": [
+      "clerk_wipe",
+      "clerk_wipe2",
+      "clerk_wipe3",
+      "clerk_wipe4"
+    ],
+    "fps": 6,
+    "origin": [
+      27,
+      84
+    ]
+  }
+}

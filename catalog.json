@@ -1,0 +1,353 @@
+[
+  {
+    "id": "shutter_open",
+    "category": "architecture",
+    "size": [
+      128,
+      172
+    ],
+    "family": "shutter"
+  },
+  {
+    "id": "shutter_closed",
+    "category": "architecture",
+    "size": [
+      128,
+      172
+    ],
+    "family": "shutter"
+  },
+  {
+    "id": "slider_closed",
+    "category": "architecture",
+    "size": [
+      144,
+      166
+    ],
+    "family": "slider"
+  },
+  {
+    "id": "slider_open",
+    "category": "architecture",
+    "size": [
+      144,
+      166
+    ],
+    "family": "slider"
+  },
+  {
+    "id": "lightbox_on",
+    "category": "architecture",
+    "size": [
+      244,
+      62
+    ],
+    "family": "lightbox"
+  },
+  {
+    "id": "lightbox_off",
+    "category": "architecture",
+    "size": [
+      244,
+      62
+    ],
+    "family": "lightbox"
+  },
+  {
+    "id": "awning",
+    "category": "architecture",
+    "size": [
+      160,
+      38
+    ],
+    "family": "awning"
+  },
+  {
+    "id": "wall_brick",
+    "category": "architecture",
+    "size": [
+      96,
+      72
+    ],
+    "family": "wall_brick"
+  },
+  {
+    "id": "floor_tile",
+    "category": "architecture",
+    "size": [
+      96,
+      32
+    ],
+    "family": "floor_tile"
+  },
+  {
+    "id": "skirting",
+    "category": "architecture",
+    "size": [
+      96,
+      14
+    ],
+    "family": "skirting"
+  },
+  {
+    "id": "tube_warm",
+    "category": "architecture",
+    "size": [
+      124,
+      24
+    ],
+    "family": "tube"
+  },
+  {
+    "id": "pane_clear",
+    "category": "architecture",
+    "size": [
+      140,
+      125
+    ],
+    "family": "pane"
+  },
+  {
+    "id": "threshold",
+    "category": "architecture",
+    "size": [
+      150,
+      24
+    ],
+    "family": "threshold"
+  },
+  {
+    "id": "sidewalk",
+    "category": "architecture",
+    "size": [
+      128,
+      34
+    ],
+    "family": "sidewalk"
+  },
+  {
+    "id": "chips",
+    "category": "merchandise",
+    "size": [
+      24,
+      36
+    ],
+    "family": "chips"
+  },
+  {
+    "id": "snack_shelf_full",
+    "category": "fixtures",
+    "size": [
+      138,
+      168
+    ],
+    "family": "snack_shelf"
+  },
+  {
+    "id": "coffee_machine",
+    "category": "fixtures",
+    "size": [
+      62,
+      76
+    ],
+    "family": "coffee_machine"
+  },
+  {
+    "id": "counter",
+    "category": "fixtures",
+    "size": [
+      175,
+      106
+    ],
+    "family": "counter"
+  },
+  {
+    "id": "pos_on",
+    "category": "fixtures",
+    "size": [
+      82,
+      70
+    ],
+    "family": "pos"
+  },
+  {
+    "id": "scanner",
+    "category": "fixtures",
+    "size": [
+      35,
+      31
+    ],
+    "family": "scanner"
+  },
+  {
+    "id": "basket",
+    "category": "fixtures",
+    "size": [
+      91,
+      78
+    ],
+    "family": "basket"
+  },
+  {
+    "id": "bollard",
+    "category": "street",
+    "size": [
+      34,
+      72
+    ],
+    "family": "bollard"
+  },
+  {
+    "id": "potted_plant",
+    "category": "street",
+    "size": [
+      52,
+      73
+    ],
+    "family": "potted_plant"
+  },
+  {
+    "id": "clerk_idle",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_idle2",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_walk1",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_walk2",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_walk3",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_walk4",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_idle3",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_idle4",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_checkout",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_checkout2",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_checkout3",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_checkout4",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_wipe",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_wipe2",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_wipe3",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  },
+  {
+    "id": "clerk_wipe4",
+    "category": "characters",
+    "size": [
+      54,
+      84
+    ],
+    "family": "clerk"
+  }
+]

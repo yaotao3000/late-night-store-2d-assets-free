@@ -1,0 +1,1 @@
+Import a loose PNG as a Sprite. For animation choose Import Strip, pick a PNG in Animation-strips, and set 54 x 84 cells, one horizontal row. The filename suffix gives the frame count. Set origin to Bottom Centre. Use the FPS in animations.json. Import WAV files as Sounds. Enable looping on ambience marked loop in audio/index.json.

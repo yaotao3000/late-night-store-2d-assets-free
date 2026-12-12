@@ -1,0 +1,1 @@
+Create a Sprite and open its Animations Editor. Import loose PNGs as frames or use Import frames from a strip on Animation-strips. Set columns to the number after strip in the filename, one row. Set origin to bottom centre and set the speed from animations.json. Import WAV files through the Sounds folder. Use a Tiled Background for the skyline and a separate rain layer.

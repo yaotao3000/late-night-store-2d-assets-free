@@ -1,0 +1,14 @@
+Production disclosure — Small Hours / Late Night Convenience Store 2.0
+
+Gemini generated the rainy storefront key art and the midnight skyline from
+art direction. The supplied images were selected and approved for this pack.
+The skyline is included in both editions. The Complete edition includes the original storefront raster PNG and a
+smaller JPEG. Storefront publicity images use that supplied raster artwork.
+
+Codex assisted with the geometric vector artwork, adaptation of Small Hours
+v1 assets, character poses, procedural sound design, Python DSP, Godot code,
+integration utilities, store layouts and documentation. The modular SVG
+sprites contain editable geometry. The WAVs were synthesized locally from
+oscillators, filtered noise, envelopes and timed impacts. The Godot showroom
+images were rendered from the shipped scene. The store concept illustration
+and the playable side-view showroom depict the shop in different styles.

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/street/potted_plant.png" id="art0"]
+
+[node name="potted_plant" type="Sprite2D"]
+centered = false
+offset = Vector2(-26.0, -73)
+texture = ExtResource("art0")
+script = ExtResource("script")
+states = {
+"potted_plant": ExtResource("art0")
+}

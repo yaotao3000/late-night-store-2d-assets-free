@@ -1,0 +1,38 @@
+[
+  {
+    "id": "welcome_chime",
+    "seconds": 2.05,
+    "loop": false,
+    "true_peak_8x_dbtp": -3.2
+  },
+  {
+    "id": "door_slide_open",
+    "seconds": 1.35,
+    "loop": false,
+    "true_peak_8x_dbtp": -3.2
+  },
+  {
+    "id": "door_slide_close",
+    "seconds": 1.55,
+    "loop": false,
+    "true_peak_8x_dbtp": -3.2
+  },
+  {
+    "id": "scanner_beep",
+    "seconds": 0.28,
+    "loop": false,
+    "true_peak_8x_dbtp": -3.2
+  },
+  {
+    "id": "rain_asphalt_loop",
+    "seconds": 8.0,
+    "loop": true,
+    "true_peak_8x_dbtp": -8.0
+  },
+  {
+    "id": "footsteps_sneakers",
+    "seconds": 1.56,
+    "loop": false,
+    "true_peak_8x_dbtp": -3.2
+  }
+]

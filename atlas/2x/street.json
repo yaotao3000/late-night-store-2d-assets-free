@@ -1,0 +1,61 @@
+{
+  "frames": {
+    "potted_plant": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 104,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "bollard": {
+      "frame": {
+        "x": 116,
+        "y": 4,
+        "w": 68,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 68,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 68,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "meta": {
+    "image": "street.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 154
+    },
+    "scale": "2"
+  }
+}

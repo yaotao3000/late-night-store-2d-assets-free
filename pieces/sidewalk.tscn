@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/architecture/sidewalk.png" id="art0"]
+
+[node name="sidewalk" type="Sprite2D"]
+centered = false
+offset = Vector2(-64.0, -34)
+texture = ExtResource("art0")
+script = ExtResource("script")
+states = {
+"sidewalk": ExtResource("art0")
+}

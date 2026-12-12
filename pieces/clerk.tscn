@@ -1,0 +1,43 @@
+[gd_scene load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_idle.png" id="art0"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_idle2.png" id="art1"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_walk1.png" id="art2"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_walk2.png" id="art3"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_walk3.png" id="art4"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_walk4.png" id="art5"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_idle3.png" id="art6"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_idle4.png" id="art7"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_checkout.png" id="art8"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_checkout2.png" id="art9"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_checkout3.png" id="art10"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_checkout4.png" id="art11"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_wipe.png" id="art12"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_wipe2.png" id="art13"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_wipe3.png" id="art14"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/characters/clerk_wipe4.png" id="art15"]
+
+[node name="clerk" type="Sprite2D"]
+centered = false
+offset = Vector2(-27.0, -84)
+texture = ExtResource("art0")
+script = ExtResource("script")
+states = {
+"clerk_idle": ExtResource("art0"),
+"clerk_idle2": ExtResource("art1"),
+"clerk_walk1": ExtResource("art2"),
+"clerk_walk2": ExtResource("art3"),
+"clerk_walk3": ExtResource("art4"),
+"clerk_walk4": ExtResource("art5"),
+"clerk_idle3": ExtResource("art6"),
+"clerk_idle4": ExtResource("art7"),
+"clerk_checkout": ExtResource("art8"),
+"clerk_checkout2": ExtResource("art9"),
+"clerk_checkout3": ExtResource("art10"),
+"clerk_checkout4": ExtResource("art11"),
+"clerk_wipe": ExtResource("art12"),
+"clerk_wipe2": ExtResource("art13"),
+"clerk_wipe3": ExtResource("art14"),
+"clerk_wipe4": ExtResource("art15")
+}

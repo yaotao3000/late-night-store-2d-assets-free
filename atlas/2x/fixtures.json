@@ -1,0 +1,157 @@
+{
+  "frames": {
+    "snack_shelf_full": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 276,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 276,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 276,
+        "h": 336
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "counter": {
+      "frame": {
+        "x": 288,
+        "y": 4,
+        "w": 350,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 212
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "basket": {
+      "frame": {
+        "x": 646,
+        "y": 4,
+        "w": 182,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 182,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 182,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "coffee_machine": {
+      "frame": {
+        "x": 836,
+        "y": 4,
+        "w": 124,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 124,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 124,
+        "h": 152
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "pos_on": {
+      "frame": {
+        "x": 4,
+        "y": 348,
+        "w": 164,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 140
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "scanner": {
+      "frame": {
+        "x": 176,
+        "y": 348,
+        "w": 70,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 62
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "meta": {
+    "image": "fixtures.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 492
+    },
+    "scale": "2"
+  }
+}

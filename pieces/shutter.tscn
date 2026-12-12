@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/architecture/shutter_open.png" id="art0"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/architecture/shutter_closed.png" id="art1"]
+
+[node name="shutter" type="Sprite2D"]
+centered = false
+offset = Vector2(-64.0, -172)
+texture = ExtResource("art1")
+script = ExtResource("script")
+states = {
+"shutter_open": ExtResource("art0"),
+"shutter_closed": ExtResource("art1")
+}

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://pieces/piece.gd" id="script"]
+[ext_resource type="Texture2D" path="res://assets/png/1x/architecture/awning.png" id="art0"]
+
+[node name="awning" type="Sprite2D"]
+centered = false
+offset = Vector2(-80.0, -38)
+texture = ExtResource("art0")
+script = ExtResource("script")
+states = {
+"awning": ExtResource("art0")
+}

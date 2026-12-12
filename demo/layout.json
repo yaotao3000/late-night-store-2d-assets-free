@@ -1,0 +1,1889 @@
+[
+  {
+    "type": "rect",
+    "box": [
+      -110,
+      -65,
+      1510,
+      860
+    ],
+    "color": "273244",
+    "layer": "sky"
+  },
+  {
+    "type": "background",
+    "box": [
+      -80,
+      -76,
+      1440,
+      615
+    ],
+    "layer": "sky",
+    "key": "skyline"
+  },
+  {
+    "type": "rect",
+    "box": [
+      -120,
+      473,
+      1540,
+      260
+    ],
+    "color": "383b50",
+    "layer": "world"
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      -120,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      -8,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      104,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      216,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      328,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      440,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      552,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      664,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      776,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      888,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      1000,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      1112,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      1224,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      1336,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "sidewalk",
+    "box": [
+      1448,
+      527,
+      112,
+      33
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "rect",
+    "box": [
+      172,
+      271,
+      893,
+      261
+    ],
+    "color": "242737",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      179,
+      281,
+      881,
+      233
+    ],
+    "color": "c28e78",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      181,
+      339,
+      878,
+      9
+    ],
+    "color": "efd09e",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      181,
+      347,
+      878,
+      4
+    ],
+    "color": "b96c5f",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      177,
+      455,
+      885,
+      52
+    ],
+    "color": "94727a",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      180,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      192,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      204,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      216,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      228,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      240,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      252,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      264,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      276,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      288,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      300,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      312,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      324,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      336,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      348,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      360,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      372,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      384,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      396,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      408,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      420,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      432,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      444,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      456,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      468,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      480,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      492,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      504,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      516,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      528,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      540,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      552,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      564,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      576,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      588,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      600,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      612,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      624,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      636,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      648,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      660,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      672,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      684,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      696,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      708,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      720,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      732,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      744,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      756,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      768,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      780,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      792,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      804,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      816,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      828,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      840,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      852,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      864,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      876,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      888,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      900,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      912,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      924,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      936,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      948,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      960,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      972,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      984,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      996,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      1008,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      1020,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      1032,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      1044,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      1056,
+      460,
+      2,
+      48
+    ],
+    "color": "815f6b",
+    "layer": "world"
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      176,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      264,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      352,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      440,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      528,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      616,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      704,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      792,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      880,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "floor_tile",
+    "box": [
+      968,
+      495,
+      88,
+      32
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      177,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      265,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      353,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      441,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      529,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      617,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      705,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      793,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      881,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "skirting",
+    "box": [
+      969,
+      523,
+      88,
+      9
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      174,
+      291,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      242,
+      291,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      310,
+      291,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      174,
+      345,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      242,
+      345,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      310,
+      345,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      174,
+      399,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      242,
+      399,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      310,
+      399,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      174,
+      453,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      242,
+      453,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "wall_brick",
+    "box": [
+      310,
+      453,
+      68,
+      54
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "rect",
+    "box": [
+      170,
+      250,
+      898,
+      48
+    ],
+    "color": "333748",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      174,
+      251,
+      891,
+      4
+    ],
+    "color": "8f9295",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      174,
+      287,
+      891,
+      5
+    ],
+    "color": "d79778",
+    "layer": "world"
+  },
+  {
+    "type": "sprite",
+    "id": "shutter_closed",
+    "box": [
+      186,
+      360,
+      91,
+      148
+    ],
+    "key": "shutter",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "pane_clear",
+    "box": [
+      280,
+      351,
+      45,
+      153
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "slider_closed",
+    "box": [
+      325,
+      334,
+      144,
+      173
+    ],
+    "key": "door",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "threshold",
+    "box": [
+      317,
+      504,
+      160,
+      26
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "awning",
+    "box": [
+      177,
+      301,
+      145,
+      39
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "awning",
+    "box": [
+      320,
+      301,
+      145,
+      39
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "lightbox_on",
+    "box": [
+      230,
+      244,
+      244,
+      59
+    ],
+    "key": "sign",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "text",
+    "text": "OPEN  24  HOURS",
+    "xy": [
+      507,
+      257
+    ],
+    "size": 15,
+    "color": "f0d2a7",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      689,
+      265,
+      324,
+      2
+    ],
+    "color": "736572",
+    "layer": "world"
+  },
+  {
+    "type": "text",
+    "text": "GROCERIES    /    HOT COFFEE",
+    "xy": [
+      785,
+      273
+    ],
+    "size": 10,
+    "color": "d2b69d",
+    "layer": "world"
+  },
+  {
+    "type": "sprite",
+    "id": "tube_warm",
+    "box": [
+      502,
+      300,
+      136,
+      26
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "tube_warm",
+    "box": [
+      689,
+      300,
+      136,
+      26
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "tube_warm",
+    "box": [
+      885,
+      300,
+      136,
+      26
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "snack_shelf_full",
+    "box": [
+      759,
+      351,
+      118,
+      152
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "snack_shelf_full",
+    "box": [
+      903,
+      354,
+      114,
+      149
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "pane_clear",
+    "box": [
+      651,
+      349,
+      103,
+      110
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "clerk_idle",
+    "box": [
+      563,
+      389,
+      54,
+      84
+    ],
+    "key": "clerk",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "counter",
+    "box": [
+      480,
+      423,
+      173,
+      88
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "pos_on",
+    "box": [
+      523,
+      395,
+      60,
+      48
+    ],
+    "key": "pos",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "scanner",
+    "box": [
+      586,
+      419,
+      29,
+      25
+    ],
+    "key": "scanner",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "coffee_machine",
+    "box": [
+      614,
+      379,
+      38,
+      53
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "basket",
+    "box": [
+      659,
+      461,
+      52,
+      46
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "rect",
+    "box": [
+      468,
+      300,
+      8,
+      222
+    ],
+    "color": "4b4d60",
+    "layer": "world"
+  },
+  {
+    "type": "rect",
+    "box": [
+      470,
+      309,
+      2,
+      200
+    ],
+    "color": "c49683",
+    "layer": "world"
+  },
+  {
+    "type": "sprite",
+    "id": "potted_plant",
+    "box": [
+      165,
+      464,
+      44,
+      62
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "bollard",
+    "box": [
+      224,
+      496,
+      19,
+      39
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  },
+  {
+    "type": "sprite",
+    "id": "bollard",
+    "box": [
+      391,
+      496,
+      19,
+      39
+    ],
+    "key": "",
+    "layer": "world",
+    "alpha": 1
+  }
+]
